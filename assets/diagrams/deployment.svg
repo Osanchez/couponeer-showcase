@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1000" viewBox="0 0 1280 1000" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="ahi" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181c"/></marker><marker id="aho" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ff5a36"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#12805a"/></marker><marker id="ahm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5f626c"/></marker></defs>
+<polygon points="0,12 12,0 24,12 36,0 48,12 60,0 72,12 84,0 96,12 108,0 120,12 132,0 144,12 156,0 168,12 180,0 192,12 204,0 216,12 228,0 240,12 252,0 264,12 276,0 288,12 300,0 312,12 324,0 336,12 348,0 360,12 372,0 384,12 396,0 408,12 420,0 432,12 444,0 456,12 468,0 480,12 492,0 504,12 516,0 528,12 540,0 552,12 564,0 576,12 588,0 600,12 612,0 624,12 636,0 648,12 660,0 672,12 684,0 696,12 708,0 720,12 732,0 744,12 756,0 768,12 780,0 792,12 804,0 816,12 828,0 840,12 852,0 864,12 876,0 888,12 900,0 912,12 924,0 936,12 948,0 960,12 972,0 984,12 996,0 1008,12 1020,0 1032,12 1044,0 1056,12 1068,0 1080,12 1092,0 1104,12 1116,0 1128,12 1140,0 1152,12 1164,0 1176,12 1188,0 1200,12 1212,0 1224,12 1236,0 1248,12 1260,0 1272,12 1284,0 1280,12 1280,988 1268,1000 1256,988 1244,1000 1232,988 1220,1000 1208,988 1196,1000 1184,988 1172,1000 1160,988 1148,1000 1136,988 1124,1000 1112,988 1100,1000 1088,988 1076,1000 1064,988 1052,1000 1040,988 1028,1000 1016,988 1004,1000 992,988 980,1000 968,988 956,1000 944,988 932,1000 920,988 908,1000 896,988 884,1000 872,988 860,1000 848,988 836,1000 824,988 812,1000 800,988 788,1000 776,988 764,1000 752,988 740,1000 728,988 716,1000 704,988 692,1000 680,988 668,1000 656,988 644,1000 632,988 620,1000 608,988 596,1000 584,988 572,1000 560,988 548,1000 536,988 524,1000 512,988 500,1000 488,988 476,1000 464,988 452,1000 440,988 428,1000 416,988 404,1000 392,988 380,1000 368,988 356,1000 344,988 332,1000 320,988 308,1000 296,988 284,1000 272,988 260,1000 248,988 236,1000 224,988 212,1000 200,988 188,1000 176,988 164,1000 152,988 140,1000 128,988 116,1000 104,988 92,1000 80,988 68,1000 56,988 44,1000 32,988 20,1000 8,988 -4,1000 0,988" fill="#fffef9" stroke="#c9c5b8" stroke-width="1.5"/>
+<text x="48" y="62" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#5f626c" text-anchor="start" letter-spacing="2.5">COUPONEER · DEPLOYMENT AND SAFETY</text>
+<text x="48" y="104" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#17181c" text-anchor="start" letter-spacing="-0.4">Where it runs, and how it stays safe</text>
+<text x="48" y="138" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#5f626c" text-anchor="start">One Mac mini at home. The public reaches it only through a tunnel; admin work stays on a private network.</text>
+<line x1="48" y1="160" x2="1232" y2="160" stroke="#c9c5b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="48" y="196" width="396" height="290" rx="14" fill="none" stroke="#17181c" stroke-width="1.4" stroke-dasharray="8 6"/>
+<text x="70" y="228" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ff5a36" text-anchor="start" letter-spacing="2">PUBLIC INTERNET</text>
+<rect x="66" y="250" width="150" height="216" rx="14" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.6"/>
+<circle cx="100" cy="282" r="16" fill="#ff5a36"/>
+<text x="100" y="288" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="86" y="330" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Visitor</text>
+<text x="86" y="360" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Any browser.</text>
+<rect x="236" y="250" width="190" height="216" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="270" cy="282" r="16" fill="#ff5a36"/>
+<text x="270" y="288" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="256" y="330" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Cloudflare</text>
+<text x="256" y="360" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">HTTPS and bot</text>
+<text x="256" y="381" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">checks. The</text>
+<text x="256" y="402" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">tunnel's far end.</text>
+<rect x="48" y="510" width="396" height="290" rx="14" fill="none" stroke="#12805a" stroke-width="1.6" stroke-dasharray="8 6"/>
+<text x="70" y="542" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#12805a" text-anchor="start" letter-spacing="2">PRIVATE NETWORK</text>
+<rect x="66" y="564" width="150" height="216" rx="14" fill="#e2f4ec" stroke="#12805a" stroke-width="1.6"/>
+<circle cx="100" cy="596" r="16" fill="#ff5a36"/>
+<text x="100" y="602" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="86" y="644" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Owner</text>
+<text x="86" y="674" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Their own</text>
+<text x="86" y="695" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">devices.</text>
+<rect x="236" y="564" width="190" height="216" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="270" cy="596" r="16" fill="#ff5a36"/>
+<text x="270" y="602" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="256" y="644" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Private link</text>
+<text x="256" y="674" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Reaches the Mac</text>
+<text x="256" y="695" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">directly. The only</text>
+<text x="256" y="716" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">way to admin</text>
+<text x="256" y="737" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">pages.</text>
+<path d="M216,358 L234,358" fill="none" stroke="#ff5a36" stroke-width="2.2" marker-end="url(#aho)" stroke-linejoin="round"/>
+<path d="M216,672 L234,672" fill="none" stroke="#12805a" stroke-width="2.2" marker-end="url(#ahg)" stroke-linejoin="round"/>
+<rect x="472" y="196" width="760" height="604" rx="14" fill="none" stroke="#17181c" stroke-width="1.4" stroke-dasharray="8 6"/>
+<text x="494" y="228" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#17181c" text-anchor="start" letter-spacing="2">THE MAC MINI</text>
+<text x="618" y="228" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">· OrbStack containers</text>
+<rect x="494" y="250" width="160" height="216" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="528" cy="282" r="16" fill="#ff5a36"/>
+<text x="528" y="288" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="514" y="330" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Tunnel</text>
+<text x="514" y="360" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">cloudflared</text>
+<text x="514" y="381" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">dials out. It</text>
+<text x="514" y="402" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">shares a</text>
+<text x="514" y="423" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">network with</text>
+<text x="514" y="444" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">web only.</text>
+<rect x="680" y="250" width="170" height="530" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="714" cy="282" r="16" fill="#ff5a36"/>
+<text x="714" y="288" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="700" y="330" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Web</text>
+<text x="700" y="360" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Next.js. The one</text>
+<text x="700" y="381" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">door to the API.</text>
+<text x="700" y="402" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">On the public</text>
+<text x="700" y="423" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">address, admin</text>
+<text x="700" y="444" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">pages answer</text>
+<text x="700" y="465" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">"not found",</text>
+<text x="700" y="486" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">even for the</text>
+<text x="700" y="507" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">owner.</text>
+<rect x="876" y="250" width="160" height="330" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="910" cy="282" r="16" fill="#ff5a36"/>
+<text x="910" y="288" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="896" y="330" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">API</text>
+<text x="896" y="360" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Sign-in on</text>
+<text x="896" y="381" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">every page and</text>
+<text x="896" y="402" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">route. Limits</text>
+<text x="896" y="423" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">on sign-in</text>
+<text x="896" y="444" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">tries, sign-ups</text>
+<text x="896" y="465" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">and plan</text>
+<text x="896" y="486" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">building. No</text>
+<text x="896" y="507" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">published port.</text>
+<rect x="1062" y="250" width="150" height="150" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="1096" cy="282" r="16" fill="#ff5a36"/>
+<text x="1096" y="288" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="1082" y="330" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Postgres</text>
+<text x="1082" y="360" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">No published</text>
+<text x="1082" y="381" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">port.</text>
+<rect x="1062" y="426" width="150" height="180" rx="14" fill="#e2f4ec" stroke="#12805a" stroke-width="1.6"/>
+<circle cx="1096" cy="458" r="16" fill="#ff5a36"/>
+<text x="1096" y="464" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="1082" y="506" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Backups</text>
+<text x="1082" y="536" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Nightly dump,</text>
+<text x="1082" y="557" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">checked; the</text>
+<text x="1082" y="578" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">last 14 kept.</text>
+<rect x="876" y="628" width="336" height="152" rx="14" fill="#fffef9" stroke="#5f626c" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="896" y="660" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#5f626c" text-anchor="start" letter-spacing="2">SECRETS</text>
+<text x="896" y="688" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Only in the server's own settings</text>
+<text x="896" y="709" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">file. Never in git, logs or the</text>
+<text x="896" y="730" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">browser.</text>
+<path d="M426,358 L492,358" fill="none" stroke="#ff5a36" stroke-width="2.2" marker-end="url(#aho)" stroke-linejoin="round"/>
+<path d="M654,358 L678,358" fill="none" stroke="#ff5a36" stroke-width="2.2" marker-end="url(#aho)" stroke-linejoin="round"/>
+<path d="M426,672 L678,672" fill="none" stroke="#12805a" stroke-width="2.2" marker-end="url(#ahg)" stroke-linejoin="round"/>
+<path d="M850,358 L874,358" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<path d="M1036,325 L1060,325" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<path d="M1137,400 L1137,424" fill="none" stroke="#12805a" stroke-width="2.2" marker-end="url(#ahg)" stroke-linejoin="round"/>
+<rect x="48" y="826" width="560" height="116" rx="12" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.6"/>
+<text x="66" y="856" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ff5a36" text-anchor="start" letter-spacing="2">THE LIVE DEMO</text>
+<text x="66" y="882" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">The public site opens straight into a demo account, with no</text>
+<text x="66" y="905" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">sign-in, so anyone can try the planner.</text>
+<text x="660" y="840" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#5f626c" text-anchor="start" letter-spacing="2">KEY</text>
+<path d="M660,876 L714,876" fill="none" stroke="#ff5a36" stroke-width="2.2" marker-end="url(#aho)" stroke-linejoin="round"/>
+<text x="730" y="882" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Public way in</text>
+<path d="M660,912 L714,912" fill="none" stroke="#12805a" stroke-width="2.2" marker-end="url(#ahg)" stroke-linejoin="round"/>
+<text x="730" y="918" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Owner's way in</text>
+<path d="M660,948 L714,948" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<text x="730" y="954" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Inside the Mac</text>
+</svg>

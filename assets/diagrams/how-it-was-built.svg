@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="ahi" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181c"/></marker><marker id="aho" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ff5a36"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#12805a"/></marker><marker id="ahm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5f626c"/></marker></defs>
+<polygon points="0,12 12,0 24,12 36,0 48,12 60,0 72,12 84,0 96,12 108,0 120,12 132,0 144,12 156,0 168,12 180,0 192,12 204,0 216,12 228,0 240,12 252,0 264,12 276,0 288,12 300,0 312,12 324,0 336,12 348,0 360,12 372,0 384,12 396,0 408,12 420,0 432,12 444,0 456,12 468,0 480,12 492,0 504,12 516,0 528,12 540,0 552,12 564,0 576,12 588,0 600,12 612,0 624,12 636,0 648,12 660,0 672,12 684,0 696,12 708,0 720,12 732,0 744,12 756,0 768,12 780,0 792,12 804,0 816,12 828,0 840,12 852,0 864,12 876,0 888,12 900,0 912,12 924,0 936,12 948,0 960,12 972,0 984,12 996,0 1008,12 1020,0 1032,12 1044,0 1056,12 1068,0 1080,12 1092,0 1104,12 1116,0 1128,12 1140,0 1152,12 1164,0 1176,12 1188,0 1200,12 1212,0 1224,12 1236,0 1248,12 1260,0 1272,12 1284,0 1280,12 1280,848 1268,860 1256,848 1244,860 1232,848 1220,860 1208,848 1196,860 1184,848 1172,860 1160,848 1148,860 1136,848 1124,860 1112,848 1100,860 1088,848 1076,860 1064,848 1052,860 1040,848 1028,860 1016,848 1004,860 992,848 980,860 968,848 956,860 944,848 932,860 920,848 908,860 896,848 884,860 872,848 860,860 848,848 836,860 824,848 812,860 800,848 788,860 776,848 764,860 752,848 740,860 728,848 716,860 704,848 692,860 680,848 668,860 656,848 644,860 632,848 620,860 608,848 596,860 584,848 572,860 560,848 548,860 536,848 524,860 512,848 500,860 488,848 476,860 464,848 452,860 440,848 428,860 416,848 404,860 392,848 380,860 368,848 356,860 344,848 332,860 320,848 308,860 296,848 284,860 272,848 260,860 248,848 236,860 224,848 212,860 200,848 188,860 176,848 164,860 152,848 140,860 128,848 116,860 104,848 92,860 80,848 68,860 56,848 44,860 32,848 20,860 8,848 -4,860 0,848" fill="#fffef9" stroke="#c9c5b8" stroke-width="1.5"/>
+<text x="48" y="62" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#5f626c" text-anchor="start" letter-spacing="2.5">COUPONEER · HOW IT WAS BUILT</text>
+<text x="48" y="104" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#17181c" text-anchor="start" letter-spacing="-0.4">How it was built</text>
+<text x="48" y="138" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#5f626c" text-anchor="start">One owner and Claude Code: an orchestrator agent plans, worker agents build, and every decision is written down.</text>
+<line x1="48" y1="160" x2="1232" y2="160" stroke="#c9c5b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="48" y="196" width="174" height="320" rx="14" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.6"/>
+<circle cx="82" cy="228" r="16" fill="#ff5a36"/>
+<text x="82" y="234" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="68" y="276" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">The owner</text>
+<text x="68" y="298" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">asks</text>
+<text x="68" y="328" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">In plain words:</text>
+<text x="68" y="349" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">a wish, a report</text>
+<text x="68" y="370" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">from the live</text>
+<text x="68" y="391" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">site, or a</text>
+<text x="68" y="412" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">correction.</text>
+<path d="M222,356 L248,356" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<rect x="250" y="196" width="174" height="320" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="284" cy="228" r="16" fill="#ff5a36"/>
+<text x="284" y="234" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="270" y="276" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">The</text>
+<text x="270" y="298" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">orchestrator</text>
+<text x="270" y="320" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">plans</text>
+<text x="270" y="350" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Claude Code</text>
+<text x="270" y="371" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">reads the code</text>
+<text x="270" y="392" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">and writes a</text>
+<text x="270" y="413" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">numbered</text>
+<text x="270" y="434" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">amendment:</text>
+<text x="270" y="455" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">facts, file</text>
+<text x="270" y="476" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">paths, choices.</text>
+<path d="M424,356 L450,356" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<rect x="452" y="196" width="174" height="320" rx="14" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.6"/>
+<circle cx="486" cy="228" r="16" fill="#ff5a36"/>
+<text x="486" y="234" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="472" y="276" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">The owner</text>
+<text x="472" y="298" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">decides</text>
+<text x="472" y="328" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Open choices are</text>
+<text x="472" y="349" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">asked as</text>
+<text x="472" y="370" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">questions. The</text>
+<text x="472" y="391" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">answers go in</text>
+<text x="472" y="412" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">the log in the</text>
+<text x="472" y="433" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">owner's words.</text>
+<path d="M626,356 L652,356" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<rect x="654" y="196" width="174" height="320" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="688" cy="228" r="16" fill="#ff5a36"/>
+<text x="688" y="234" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="674" y="276" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Workers</text>
+<text x="674" y="298" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">build</text>
+<text x="674" y="328" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Each worker</text>
+<text x="674" y="349" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">agent gets one</text>
+<text x="674" y="370" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">unit: its files,</text>
+<text x="674" y="391" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">its contract and</text>
+<text x="674" y="412" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">its checks.</text>
+<path d="M828,356 L854,356" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<rect x="856" y="196" width="174" height="320" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="890" cy="228" r="16" fill="#ff5a36"/>
+<text x="890" y="234" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="876" y="276" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Checks</text>
+<text x="876" y="306" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Tests in Docker,</text>
+<text x="876" y="327" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">a fresh reviewer</text>
+<text x="876" y="348" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">agent for risky</text>
+<text x="876" y="369" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">changes,</text>
+<text x="876" y="390" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">screenshots in</text>
+<text x="876" y="411" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">headless Chrome.</text>
+<path d="M1030,356 L1056,356" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<rect x="1058" y="196" width="174" height="320" rx="14" fill="#e2f4ec" stroke="#12805a" stroke-width="1.6"/>
+<circle cx="1092" cy="228" r="16" fill="#ff5a36"/>
+<text x="1092" y="234" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="1078" y="276" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Deploy</text>
+<text x="1078" y="306" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">A database</text>
+<text x="1078" y="327" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">backup, then the</text>
+<text x="1078" y="348" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Mac mini pulls</text>
+<text x="1078" y="369" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">the code and</text>
+<text x="1078" y="390" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">rebuilds.</text>
+<rect x="48" y="576" width="760" height="240" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<text x="72" y="612" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#17181c" text-anchor="start" letter-spacing="2">THE DECISIONS LOG</text>
+<text x="72" y="656" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ff5a36" text-anchor="start">AMENDMENT 52</text>
+<text x="238" y="656" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">every shopper's own store; ads from Flipp each week</text>
+<text x="72" y="694" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ff5a36" text-anchor="start">AMENDMENT 58</text>
+<text x="238" y="694" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">a coupon is used only on products it covers</text>
+<text x="72" y="732" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ff5a36" text-anchor="start">AMENDMENT 63</text>
+<text x="238" y="732" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">in-store plans and online-order plans</text>
+<text x="72" y="770" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#ff5a36" text-anchor="start">AMENDMENT 67</text>
+<text x="238" y="770" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">the coupon window on plans</text>
+<text x="72" y="804" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#5f626c" text-anchor="start">One file holds every design, the owner's words, the reasons and what was ruled out.</text>
+<path d="M337,516 L337,576" fill="none" stroke="#5f626c" stroke-width="1.6" stroke-dasharray="4 5"/>
+<path d="M539,516 L539,576" fill="none" stroke="#5f626c" stroke-width="1.6" stroke-dasharray="4 5"/>
+<rect x="838" y="576" width="394" height="240" rx="12" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.6"/>
+<text x="856" y="606" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ff5a36" text-anchor="start" letter-spacing="2">THEN</text>
+<text x="856" y="632" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#5f626c" text-anchor="start">The owner uses the live site. The next</text>
+<text x="856" y="656" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#5f626c" text-anchor="start">report or wish starts the next</text>
+<text x="856" y="680" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#5f626c" text-anchor="start">amendment.</text>
+<text x="856" y="704" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#5f626c" text-anchor="start"></text>
+<text x="856" y="728" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#5f626c" text-anchor="start">Writing units run on Claude Sonnet.</text>
+<text x="856" y="752" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#5f626c" text-anchor="start">Risky changes get a fresh review on</text>
+<text x="856" y="776" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="400" fill="#5f626c" text-anchor="start">Claude Opus.</text>
+</svg>

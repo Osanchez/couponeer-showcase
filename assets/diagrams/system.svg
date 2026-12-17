@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="ahi" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181c"/></marker><marker id="aho" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ff5a36"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#12805a"/></marker><marker id="ahm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5f626c"/></marker></defs>
+<polygon points="0,12 12,0 24,12 36,0 48,12 60,0 72,12 84,0 96,12 108,0 120,12 132,0 144,12 156,0 168,12 180,0 192,12 204,0 216,12 228,0 240,12 252,0 264,12 276,0 288,12 300,0 312,12 324,0 336,12 348,0 360,12 372,0 384,12 396,0 408,12 420,0 432,12 444,0 456,12 468,0 480,12 492,0 504,12 516,0 528,12 540,0 552,12 564,0 576,12 588,0 600,12 612,0 624,12 636,0 648,12 660,0 672,12 684,0 696,12 708,0 720,12 732,0 744,12 756,0 768,12 780,0 792,12 804,0 816,12 828,0 840,12 852,0 864,12 876,0 888,12 900,0 912,12 924,0 936,12 948,0 960,12 972,0 984,12 996,0 1008,12 1020,0 1032,12 1044,0 1056,12 1068,0 1080,12 1092,0 1104,12 1116,0 1128,12 1140,0 1152,12 1164,0 1176,12 1188,0 1200,12 1212,0 1224,12 1236,0 1248,12 1260,0 1272,12 1284,0 1280,12 1280,848 1268,860 1256,848 1244,860 1232,848 1220,860 1208,848 1196,860 1184,848 1172,860 1160,848 1148,860 1136,848 1124,860 1112,848 1100,860 1088,848 1076,860 1064,848 1052,860 1040,848 1028,860 1016,848 1004,860 992,848 980,860 968,848 956,860 944,848 932,860 920,848 908,860 896,848 884,860 872,848 860,860 848,848 836,860 824,848 812,860 800,848 788,860 776,848 764,860 752,848 740,860 728,848 716,860 704,848 692,860 680,848 668,860 656,848 644,860 632,848 620,860 608,848 596,860 584,848 572,860 560,848 548,860 536,848 524,860 512,848 500,860 488,848 476,860 464,848 452,860 440,848 428,860 416,848 404,860 392,848 380,860 368,848 356,860 344,848 332,860 320,848 308,860 296,848 284,860 272,848 260,860 248,848 236,860 224,848 212,860 200,848 188,860 176,848 164,860 152,848 140,860 128,848 116,860 104,848 92,860 80,848 68,860 56,848 44,860 32,848 20,860 8,848 -4,860 0,848" fill="#fffef9" stroke="#c9c5b8" stroke-width="1.5"/>
+<text x="48" y="62" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#5f626c" text-anchor="start" letter-spacing="2.5">COUPONEER · SYSTEM OVERVIEW</text>
+<text x="48" y="104" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#17181c" text-anchor="start" letter-spacing="-0.4">Couponeer: the system</text>
+<text x="48" y="138" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#5f626c" text-anchor="start">A phone asks for this week's plans; everything behind it runs on one Mac mini at home.</text>
+<line x1="48" y1="160" x2="1232" y2="160" stroke="#c9c5b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="48" y="262" width="176" height="250" rx="14" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.6"/>
+<circle cx="82" cy="294" r="16" fill="#ff5a36"/>
+<text x="82" y="300" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="68" y="342" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#17181c" text-anchor="start">Shopper</text>
+<text x="68" y="374" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">A phone or any</text>
+<text x="68" y="397" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">browser. The</text>
+<text x="68" y="420" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">site installs to</text>
+<text x="68" y="443" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">the home screen.</text>
+<rect x="252" y="262" width="180" height="250" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="286" cy="294" r="16" fill="#ff5a36"/>
+<text x="286" y="300" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="272" y="342" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#17181c" text-anchor="start">Cloudflare</text>
+<text x="272" y="374" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">HTTPS at the</text>
+<text x="272" y="397" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">edge. A tunnel</text>
+<text x="272" y="420" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">the Mac dials</text>
+<text x="272" y="443" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">out to, so no</text>
+<text x="272" y="466" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">port is open.</text>
+<rect x="462" y="196" width="554" height="630" rx="14" fill="none" stroke="#17181c" stroke-width="1.4" stroke-dasharray="8 6"/>
+<text x="486" y="230" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#17181c" text-anchor="start" letter-spacing="2">THE MAC MINI</text>
+<text x="612" y="230" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">· containers in OrbStack</text>
+<rect x="486" y="262" width="196" height="250" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="520" cy="294" r="16" fill="#ff5a36"/>
+<text x="520" y="300" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="506" y="342" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#17181c" text-anchor="start">Web</text>
+<text x="506" y="374" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Next.js. Every</text>
+<text x="506" y="397" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">page the shopper</text>
+<text x="506" y="420" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">sees; passes data</text>
+<text x="506" y="443" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">requests on to the</text>
+<text x="506" y="466" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">API.</text>
+<rect x="712" y="262" width="280" height="330" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="746" cy="294" r="16" fill="#ff5a36"/>
+<text x="746" y="300" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="732" y="342" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#17181c" text-anchor="start">API</text>
+<text x="732" y="374" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">FastAPI and Python. Deals,</text>
+<text x="732" y="397" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">coupons, accounts, and the</text>
+<text x="732" y="420" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">plan solver. Background</text>
+<text x="732" y="443" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">jobs: the weekly ad import,</text>
+<text x="732" y="466" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">price lookups and the plan</text>
+<text x="732" y="489" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">generator.</text>
+<rect x="712" y="636" width="130" height="166" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="746" cy="668" r="16" fill="#ff5a36"/>
+<text x="746" y="674" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="732" y="716" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">Postgres</text>
+<text x="732" y="746" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Deals,</text>
+<text x="732" y="767" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">plans,</text>
+<text x="732" y="788" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">accounts</text>
+<rect x="862" y="636" width="130" height="166" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="896" cy="668" r="16" fill="#ff5a36"/>
+<text x="896" y="674" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="882" y="716" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#17181c" text-anchor="start">OCR</text>
+<text x="882" y="746" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">Reads text</text>
+<text x="882" y="767" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="400" fill="#5f626c" text-anchor="start">in photos</text>
+<rect x="1040" y="196" width="200" height="630" rx="14" fill="none" stroke="#17181c" stroke-width="1.4" stroke-dasharray="8 6"/>
+<text x="1060" y="230" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#ff5a36" text-anchor="start" letter-spacing="2">OUTSIDE</text>
+<rect x="1056" y="262" width="168" height="100" rx="14" fill="#fffef9" stroke="#ff5a36" stroke-width="1.6" stroke-dasharray="7 5"/>
+<circle cx="1090" cy="296" r="16" fill="#ff5a36"/>
+<text x="1090" y="302" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">7</text>
+<text x="1116" y="303" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#17181c" text-anchor="start">Flipp</text>
+<text x="1076" y="336" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">the weekly ad</text>
+<rect x="1056" y="377" width="168" height="100" rx="14" fill="#fffef9" stroke="#ff5a36" stroke-width="1.6" stroke-dasharray="7 5"/>
+<circle cx="1090" cy="411" r="16" fill="#ff5a36"/>
+<text x="1090" y="417" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">8</text>
+<text x="1116" y="418" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#17181c" text-anchor="start">CVS.com</text>
+<text x="1076" y="451" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">listing pages</text>
+<rect x="1056" y="492" width="168" height="100" rx="14" fill="#fffef9" stroke="#ff5a36" stroke-width="1.6" stroke-dasharray="7 5"/>
+<circle cx="1090" cy="526" r="16" fill="#ff5a36"/>
+<text x="1090" y="532" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<text x="1116" y="533" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#17181c" text-anchor="start">Claude</text>
+<text x="1076" y="566" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">reads photos</text>
+<path d="M224,387 L250,387" fill="none" stroke="#ff5a36" stroke-width="2.2" marker-end="url(#aho)" stroke-linejoin="round"/>
+<path d="M432,387 L484,387" fill="none" stroke="#ff5a36" stroke-width="2.2" marker-end="url(#aho)" stroke-linejoin="round"/>
+<path d="M682,387 L710,387" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<path d="M992,312 L1054,312" fill="none" stroke="#ff5a36" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#aho)" stroke-linejoin="round"/>
+<path d="M992,427 L1054,427" fill="none" stroke="#ff5a36" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#aho)" stroke-linejoin="round"/>
+<path d="M992,542 L1054,542" fill="none" stroke="#ff5a36" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#aho)" stroke-linejoin="round"/>
+<path d="M777,592 L777,634" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<path d="M927,592 L927,634" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<text x="52" y="600" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#5f626c" text-anchor="start" letter-spacing="2">KEY</text>
+<path d="M52,636 L106,636" fill="none" stroke="#ff5a36" stroke-width="2.2" marker-end="url(#aho)" stroke-linejoin="round"/>
+<text x="122" y="642" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">A shopper's request</text>
+<path d="M52,672 L106,672" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<text x="122" y="678" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Inside the Mac</text>
+<path d="M52,708 L106,708" fill="none" stroke="#ff5a36" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#aho)" stroke-linejoin="round"/>
+<text x="122" y="714" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Outside sources</text>
+</svg>

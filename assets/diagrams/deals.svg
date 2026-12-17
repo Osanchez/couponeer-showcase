@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="900" viewBox="0 0 1280 900" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="ahi" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#17181c"/></marker><marker id="aho" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#ff5a36"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#12805a"/></marker><marker id="ahm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5f626c"/></marker></defs>
+<polygon points="0,12 12,0 24,12 36,0 48,12 60,0 72,12 84,0 96,12 108,0 120,12 132,0 144,12 156,0 168,12 180,0 192,12 204,0 216,12 228,0 240,12 252,0 264,12 276,0 288,12 300,0 312,12 324,0 336,12 348,0 360,12 372,0 384,12 396,0 408,12 420,0 432,12 444,0 456,12 468,0 480,12 492,0 504,12 516,0 528,12 540,0 552,12 564,0 576,12 588,0 600,12 612,0 624,12 636,0 648,12 660,0 672,12 684,0 696,12 708,0 720,12 732,0 744,12 756,0 768,12 780,0 792,12 804,0 816,12 828,0 840,12 852,0 864,12 876,0 888,12 900,0 912,12 924,0 936,12 948,0 960,12 972,0 984,12 996,0 1008,12 1020,0 1032,12 1044,0 1056,12 1068,0 1080,12 1092,0 1104,12 1116,0 1128,12 1140,0 1152,12 1164,0 1176,12 1188,0 1200,12 1212,0 1224,12 1236,0 1248,12 1260,0 1272,12 1284,0 1280,12 1280,888 1268,900 1256,888 1244,900 1232,888 1220,900 1208,888 1196,900 1184,888 1172,900 1160,888 1148,900 1136,888 1124,900 1112,888 1100,900 1088,888 1076,900 1064,888 1052,900 1040,888 1028,900 1016,888 1004,900 992,888 980,900 968,888 956,900 944,888 932,900 920,888 908,900 896,888 884,900 872,888 860,900 848,888 836,900 824,888 812,900 800,888 788,900 776,888 764,900 752,888 740,900 728,888 716,900 704,888 692,900 680,888 668,900 656,888 644,900 632,888 620,900 608,888 596,900 584,888 572,900 560,888 548,900 536,888 524,900 512,888 500,900 488,888 476,900 464,888 452,900 440,888 428,900 416,888 404,900 392,888 380,900 368,888 356,900 344,888 332,900 320,888 308,900 296,888 284,900 272,888 260,900 248,888 236,900 224,888 212,900 200,888 188,900 176,888 164,900 152,888 140,900 128,888 116,900 104,888 92,900 80,888 68,900 56,888 44,900 32,888 20,900 8,888 -4,900 0,888" fill="#fffef9" stroke="#c9c5b8" stroke-width="1.5"/>
+<text x="48" y="62" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="600" fill="#5f626c" text-anchor="start" letter-spacing="2.5">COUPONEER · PART 3</text>
+<text x="48" y="104" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="#17181c" text-anchor="start" letter-spacing="-0.4">Where deals come from</text>
+<text x="48" y="138" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="400" fill="#5f626c" text-anchor="start">Three sources feed one list of the week's deals; each plan type then takes the deals it may use.</text>
+<line x1="48" y1="160" x2="1232" y2="160" stroke="#c9c5b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="48" y="196" width="380" height="130" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="82" cy="230" r="16" fill="#ff5a36"/>
+<text x="82" y="236" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="108" y="237" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#17181c" text-anchor="start">The weekly ad</text>
+<text x="68" y="270" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Every deal printed in the ad, read from</text>
+<text x="68" y="293" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Flipp each week.</text>
+<rect x="48" y="346" width="380" height="150" rx="14" fill="#fffef9" stroke="#ff5a36" stroke-width="1.6" stroke-dasharray="7 5"/>
+<circle cx="82" cy="380" r="16" fill="#ff5a36"/>
+<text x="82" y="386" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="108" y="387" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#17181c" text-anchor="start">CVS.com</text>
+<text x="68" y="420" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">ExtraBucks offers and sales that the ad</text>
+<text x="68" y="443" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">does not print, seen on CVS.com's</text>
+<text x="68" y="466" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">listing pages.</text>
+<rect x="48" y="516" width="380" height="300" rx="14" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.6"/>
+<circle cx="82" cy="550" r="16" fill="#ff5a36"/>
+<text x="82" y="556" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="108" y="557" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#17181c" text-anchor="start">Shopper reports</text>
+<circle cx="80" cy="595" r="6" fill="#ff5a36"/>
+<text x="98" y="600" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">A photo of a sale sign</text>
+<path d="M80,604 L80,642" fill="none" stroke="#ff5a36" stroke-width="1.6"/>
+<circle cx="80" cy="639" r="6" fill="#ff5a36"/>
+<text x="98" y="644" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">OCR reads its text</text>
+<path d="M80,648 L80,686" fill="none" stroke="#ff5a36" stroke-width="1.6"/>
+<circle cx="80" cy="683" r="6" fill="#ff5a36"/>
+<text x="98" y="688" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">Claude reads the sign</text>
+<path d="M80,692 L80,730" fill="none" stroke="#ff5a36" stroke-width="1.6"/>
+<circle cx="80" cy="727" r="6" fill="#ff5a36"/>
+<text x="98" y="732" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">Fixed rules decide, or the owner</text>
+<text x="98" y="755" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">reviews it</text>
+<text x="68" y="790" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="400" fill="#5f626c" text-anchor="start">Shows only in the editions it was reported from.</text>
+<rect x="488" y="196" width="300" height="620" rx="14" fill="#ffffff" stroke="#17181c" stroke-width="1.6"/>
+<circle cx="522" cy="230" r="16" fill="#ff5a36"/>
+<text x="522" y="236" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="548" y="237" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#17181c" text-anchor="start">The week's deals</text>
+<text x="508" y="280" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Every deal carries a tag for</text>
+<text x="508" y="303" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">where it came from:</text>
+<rect x="508" y="336" width="107" height="30" rx="15.0" fill="#ffffff" stroke="#17181c" stroke-width="1.4"/>
+<text x="561.5" y="356.4" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#17181c" text-anchor="middle">Weekly ad</text>
+<rect x="508" y="380" width="89" height="30" rx="15.0" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.4"/>
+<text x="552.5" y="400.4" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#ff5a36" text-anchor="middle">CVS.com</text>
+<rect x="508" y="424" width="98" height="30" rx="15.0" fill="#ffffff" stroke="#ff5a36" stroke-width="1.4"/>
+<text x="557.0" y="444.4" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#ff5a36" text-anchor="middle">Reported</text>
+<text x="508" y="500" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Shoppers can mark a deal "Not</text>
+<text x="508" y="523" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">valid". Enough votes from</text>
+<text x="508" y="546" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">settled accounts take it out.</text>
+<text x="508" y="620" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">Coupons are only put on the</text>
+<text x="508" y="643" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">products they cover. When the</text>
+<text x="508" y="666" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">fit is unsure, the coupon is</text>
+<text x="508" y="689" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">left off.</text>
+<path d="M428,261 L486,261" fill="none" stroke="#17181c" stroke-width="2.2" marker-end="url(#ahi)" stroke-linejoin="round"/>
+<path d="M428,421 L486,421" fill="none" stroke="#ff5a36" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#aho)" stroke-linejoin="round"/>
+<path d="M428,666 L486,666" fill="none" stroke="#ff5a36" stroke-width="2.2" marker-end="url(#aho)" stroke-linejoin="round"/>
+<rect x="848" y="196" width="384" height="300" rx="14" fill="#e2f4ec" stroke="#12805a" stroke-width="1.6"/>
+<circle cx="882" cy="230" r="16" fill="#12805a"/>
+<text x="882" y="236" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="908" y="237" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#17181c" text-anchor="start">In-store plans</text>
+<text x="868" y="280" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">Use the weekly ad and shopper reports.</text>
+<text x="868" y="303" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">Never a deal that only CVS.com shows. Up</text>
+<text x="868" y="326" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">to 14 trips; ExtraBucks earned on one</text>
+<text x="868" y="349" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">trip pay for a later one.</text>
+<rect x="848" y="516" width="384" height="300" rx="14" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.6"/>
+<circle cx="882" cy="550" r="16" fill="#ff5a36"/>
+<text x="882" y="556" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+<text x="908" y="557" font-family="Outfit, 'Avenir Next', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#17181c" text-anchor="start">Online-order plans</text>
+<text x="868" y="600" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">Use the weekly ad plus CVS.com's own</text>
+<text x="868" y="623" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">offers and sales. Never a report or an</text>
+<text x="868" y="646" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">in-store-only deal. One CVS.com order,</text>
+<text x="868" y="669" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#17181c" text-anchor="start">digital coupons only, shipping counted.</text>
+<text x="868" y="420" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#12805a" text-anchor="start" letter-spacing="2">TAKES</text>
+<rect x="868" y="436" width="107" height="30" rx="15.0" fill="#ffffff" stroke="#17181c" stroke-width="1.4"/>
+<text x="921.5" y="456.4" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#17181c" text-anchor="middle">Weekly ad</text>
+<rect x="987" y="436" width="98" height="30" rx="15.0" fill="#ffffff" stroke="#ff5a36" stroke-width="1.4"/>
+<text x="1036.0" y="456.4" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#ff5a36" text-anchor="middle">Reported</text>
+<text x="868" y="740" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#ff5a36" text-anchor="start" letter-spacing="2">TAKES</text>
+<rect x="868" y="756" width="107" height="30" rx="15.0" fill="#ffffff" stroke="#17181c" stroke-width="1.4"/>
+<text x="921.5" y="776.4" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#17181c" text-anchor="middle">Weekly ad</text>
+<rect x="987" y="756" width="89" height="30" rx="15.0" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.4"/>
+<text x="1031.5" y="776.4" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#ff5a36" text-anchor="middle">CVS.com</text>
+<path d="M788,346 L846,346" fill="none" stroke="#12805a" stroke-width="2.2" marker-end="url(#ahg)" stroke-linejoin="round"/>
+<path d="M788,666 L846,666" fill="none" stroke="#ff5a36" stroke-width="2.2" marker-end="url(#aho)" stroke-linejoin="round"/>
+<rect x="48" y="849" width="40" height="22" rx="6" fill="#ffffff" stroke="#17181c" stroke-width="1.5"/>
+<text x="102" y="866" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">From the ad</text>
+<rect x="237" y="849" width="40" height="22" rx="6" fill="#fffef9" stroke="#ff5a36" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="291" y="866" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">From CVS.com</text>
+<rect x="434" y="849" width="40" height="22" rx="6" fill="#fff1eb" stroke="#ff5a36" stroke-width="1.5"/>
+<text x="488" y="866" font-family="'DM Sans', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="400" fill="#5f626c" text-anchor="start">From shoppers</text>
+</svg>
