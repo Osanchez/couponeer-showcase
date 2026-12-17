@@ -76,4 +76,4 @@ Each coupon in a plan has a checkbox to mark it clipped, and opens a window with
 A shopper can also build a deal of their own: pick the offers they want, and the plan holds only those, worked out again with every tap. Up to four suggestions follow, each with its reason: "Same aisle as your picks" or "Nearby aisle", what it costs more and what it gets, and the ExtraBucks the plan would otherwise leave unspent. Limits, printable coupons and likely-eligible products are behind Options.
 
 ![Build a deal](../assets/screenshots/build-a-deal.png)
-*Build a deal: picks, the trips, and suggestions that say why.*
+*Build a deal: picks, the totals and trip count, and suggestions that say why.*

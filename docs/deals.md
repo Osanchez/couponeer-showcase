@@ -18,7 +18,7 @@ CVS.com shows offers the printed ad does not:
 The owner can switch any of these off. A deal that disappears from CVS.com is hidden, never deleted, and comes back if CVS shows it again.
 
 ![Offers only on CVS.com](../assets/screenshots/site-offers.png)
-*Offers that CVS.com shows and the printed ad does not, each marked as such.*
+*Offers that CVS.com shows and the printed ad does not are marked "On CVS's site, not in the ad".*
 
 ## 3. Shopper reports
 

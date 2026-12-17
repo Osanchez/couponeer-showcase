@@ -46,9 +46,6 @@ CVS prints different flyers for different regions. An **edition** is one ad for 
 
 The owner reviews an ad in one place: the page picture, with zoom and pan, and the list of that page's deals beside it. Selecting a deal outlines its block on the page; tapping a block finds its deal in the list. Each deal can be edited in place or marked "Not a deal", a "Needs a look" filter shows the deals the checks flagged, and the whole ad is approved or rejected from the top. This page is on the private address only.
 
-![The weekly ad page viewer](../assets/screenshots/ad-viewer.png)
-*The page viewer: one page of the ad with its deals outlined, and the list beside it.*
-
 ## What happens next
 
 Many deals in the ad print no price, only a reward. Those prices are found on CVS.com: see [finding prices](finding-prices.md). Deals also arrive from CVS.com itself and from shoppers: see [where deals come from](deals.md).

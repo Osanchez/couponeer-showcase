@@ -7,7 +7,7 @@
 <p align="center">Turns the CVS weekly ad into shopping plans: what to buy, which coupons to clip, and the order of trips so one trip's rewards pay for the next.</p>
 
 <p align="center">
-  <strong><a href="https://couponeer.osanchezdev.com">Live site</a></strong> (opens straight into a demo account, no sign-in) ·
+  <strong><a href="https://couponeer.osanchezdev.com">Live site</a></strong> (opens straight into a read-only demo account, no sign-in; create an account to save plans) ·
   <a href="docs/weekly-ad.md">The weekly ad</a> ·
   <a href="docs/finding-prices.md">Finding prices</a> ·
   <a href="docs/deals.md">Where deals come from</a> ·
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/screenshots/plan.png" alt="A Couponeer plan on a phone: trips in order, each as a receipt with items, coupons, ExtraBucks used and earned, and a grand total" width="100%">
+  <img src="assets/screenshots/plan.png" alt="A Couponeer plan: trips in order, each as a receipt with items, coupons, a total and the ExtraBucks it earns for the next trip" width="100%">
 </p>
 
 ## Why it's different
@@ -52,32 +52,29 @@ A phone or browser reaches the web app through Cloudflare. The web app passes da
 - **Build a deal.** Pick the offers you want and the plan is worked out again at once. Suggestions say why they fit: same aisle, and what they add for what they cost.
 - **Every offer, with the math.** Each ExtraBucks offer in the ad, the cheapest way to qualify, the coupons it uses and the net cost.
 - **Your store's ad.** Shoppers pick their store; areas that get the same flyer share one edition. See [the weekly ad](docs/weekly-ad.md).
-- **Shopper reports.** A photo of a sale sign can become a deal for shoppers of the same ad, and anyone can mark a deal "Not valid". See [where deals come from](docs/deals.md).
+- **Shopper reports.** Anyone can mark a deal "Not valid". Photo reports, where a picture of a sale sign becomes a deal for shoppers of the same ad, are behind a switch the owner controls. See [where deals come from](docs/deals.md).
 - **Saved plans** in each shopper's account, plus their own shelf prices for items the ad doesn't price.
 - **A home page with a voxel model of the store**, and light and dark modes.
 
 ## Screenshots
 
 ![The sign-in page](assets/screenshots/login.png)
-*The front door: a receipt-style sign-in with money falling behind it. The live site skips it and opens in a demo account.*
+*The front door: a receipt-style sign-in with money falling behind it. The live site skips it and opens in a read-only demo account.*
 
 ![This week's plans](assets/screenshots/deals.png)
-*This week's plans as cards: what you pay, what you save, and the items, with an in-store and online switch.*
+*This week's plans as cards: what you pay, the percent saved, trips and items, with an in-store and online switch.*
 
 ![A plan](assets/screenshots/plan.png)
-*One plan, trip by trip: each trip is a receipt, with the ExtraBucks it earns paying for the next.*
+*One plan, trip by trip: each trip is a receipt, and the ExtraBucks it earns roll into the next.*
 
 ![The coupon window](assets/screenshots/coupon-window.png)
 *The coupon window: where the coupon came from, the block of the weekly ad it was printed in, and the clip checkbox.*
 
 ![Build a deal](assets/screenshots/build-a-deal.png)
-*Build a deal: pick offers, see the trips update, and take suggestions that say why they fit.*
+*Build a deal: pick offers and the totals and trip count update at once; suggestions say why they fit and what they add for what they cost.*
 
 ![Offers only on CVS.com](assets/screenshots/site-offers.png)
-*ExtraBucks offers that CVS.com shows but the printed ad does not, each marked as such.*
-
-![The weekly ad page viewer](assets/screenshots/ad-viewer.png)
-*The owner's page viewer: each ad page with its deals outlined, and the list of deals on that page beside it.*
+*Every ExtraBucks offer with its math. Offers that CVS.com shows but the printed ad does not are marked "On CVS's site, not in the ad".*
 
 ## Tech stack
 
